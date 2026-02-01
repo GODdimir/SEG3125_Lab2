@@ -11,7 +11,6 @@ function openInfo(evt, tabName) {
   evt.currentTarget.className += " active";
 }
 
-// Read preferences from the Client tab controls
 function getUserPrefs() {
   return {
     vegetarian: document.getElementById("prefVegetarian").checked,
@@ -20,7 +19,6 @@ function getUserPrefs() {
   };
 }
 
-// Called whenever preferences change
 function updateProductList() {
   populateListProductChoices("displayProduct");
 }
@@ -76,7 +74,6 @@ function selectedItems() {
     if (ele[i].checked) {
       chosenProducts.push(ele[i].value);
 
-      // show item with price
       const prod = products.find(p => p.name === ele[i].value);
       const line = document.createElement("span");
       line.textContent = prod
