@@ -1,0 +1,47 @@
+/* Existing tab CSS stays as-is... */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.site-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: #555;
+}
+
+.panel {
+  margin: 12px 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+}
+
+.field {
+  display: block;
+  margin: 6px 0;
+}
+
+.block {
+  margin-top: 12px;
+  padding: 10px 12px;
+}
+
+.site-footer {
+  margin-top: 24px;
+  padding: 14px 20px;
+  border-top: 1px solid #ddd;
+  color: #555;
+  text-align: center;
+}
